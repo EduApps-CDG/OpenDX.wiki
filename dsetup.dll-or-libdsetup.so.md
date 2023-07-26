@@ -1,4 +1,4 @@
-As far as i know, this file contains important information about DirectX version.
+DirectX Setup API (Legacy code for DX9 maybe).
 
 ## Completed functions
 
