@@ -17,3 +17,5 @@ This file set the parameters to the version and revision code for DirectX respec
 |10 - VISTA | To discover  | To discover   | To Do  |
 |11 - 7-10  | To discover  | To discover   | To Do  |
 |12 - 10-11 | To discover  | To discover   | To Do  |
+
+**Note:** OpenDX will fallback to 0 for unknown codes.
